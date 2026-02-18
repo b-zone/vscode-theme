@@ -1,0 +1,28 @@
+{
+  "name": "b-zone-scss-theme",
+  "displayName": "itlook",
+  "description": "A muted dark theme for SCSS, HTML, and React",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "b-zone.scss-namespace.injection",
+        "path": "./syntaxes/scss-namespace.json",
+        "injectTo": ["source.css.scss"]
+      }
+    ],
+    "themes": [
+      {
+        "label": "b-zone",
+        "uiTheme": "vs-dark",
+        "path": "./themes/b-zone-color-theme.json"
+      }
+    ]
+  }
+}
